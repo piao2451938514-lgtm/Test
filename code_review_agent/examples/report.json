@@ -1,0 +1,512 @@
+{
+  "file": "examples/sample_bad_code.py",
+  "review_timestamp": "2026-06-25T16:36:39.129911",
+  "checks": {
+    "style": {
+      "file": "examples/sample_bad_code.py",
+      "score": 5.32,
+      "issues": [
+        {
+          "line": 9,
+          "type": "convention",
+          "code": "C0303",
+          "message": "Trailing whitespace (trailing-whitespace)",
+          "severity": "low"
+        },
+        {
+          "line": 12,
+          "type": "convention",
+          "code": "C0303",
+          "message": "Trailing whitespace (trailing-whitespace)",
+          "severity": "low"
+        },
+        {
+          "line": 15,
+          "type": "convention",
+          "code": "C0303",
+          "message": "Trailing whitespace (trailing-whitespace)",
+          "severity": "low"
+        },
+        {
+          "line": 20,
+          "type": "convention",
+          "code": "C0303",
+          "message": "Trailing whitespace (trailing-whitespace)",
+          "severity": "low"
+        },
+        {
+          "line": 60,
+          "type": "convention",
+          "code": "C0303",
+          "message": "Trailing whitespace (trailing-whitespace)",
+          "severity": "low"
+        },
+        {
+          "line": 82,
+          "type": "convention",
+          "code": "C0303",
+          "message": "Trailing whitespace (trailing-whitespace)",
+          "severity": "low"
+        },
+        {
+          "line": 1,
+          "type": "convention",
+          "code": "C0114",
+          "message": "Missing module docstring (missing-module-docstring)",
+          "severity": "low"
+        },
+        {
+          "line": 7,
+          "type": "convention",
+          "code": "C0116",
+          "message": "Missing function or method docstring (missing-function-docstring)",
+          "severity": "low"
+        },
+        {
+          "line": 8,
+          "type": "warning",
+          "code": "W0123",
+          "message": "Use of eval (eval-used)",
+          "severity": "medium"
+        },
+        {
+          "line": 13,
+          "type": "convention",
+          "code": "C0121",
+          "message": "Comparison 'user_input == None' should be 'user_input is None' (singleton-comparison)",
+          "severity": "low"
+        },
+        {
+          "line": 18,
+          "type": "warning",
+          "code": "W0702",
+          "message": "No exception type(s) specified (bare-except)",
+          "severity": "medium"
+        },
+        {
+          "line": 17,
+          "type": "warning",
+          "code": "W0122",
+          "message": "Use of exec (exec-used)",
+          "severity": "medium"
+        },
+        {
+          "line": 10,
+          "type": "warning",
+          "code": "W0612",
+          "message": "Unused variable 'password' (unused-variable)",
+          "severity": "medium"
+        },
+        {
+          "line": 11,
+          "type": "warning",
+          "code": "W0612",
+          "message": "Unused variable 'secret_key' (unused-variable)",
+          "severity": "medium"
+        },
+        {
+          "line": 24,
+          "type": "convention",
+          "code": "C0116",
+          "message": "Missing function or method docstring (missing-function-docstring)",
+          "severity": "low"
+        },
+        {
+          "line": 24,
+          "type": "refactor",
+          "code": "R0917",
+          "message": "Too many positional arguments (10/5) (too-many-positional-arguments)",
+          "severity": "low"
+        },
+        {
+          "line": 26,
+          "type": "refactor",
+          "code": "R1702",
+          "message": "Too many nested blocks (11/5) (too-many-nested-blocks)",
+          "severity": "low"
+        },
+        {
+          "line": 24,
+          "type": "refactor",
+          "code": "R0912",
+          "message": "Too many branches (23/12) (too-many-branches)",
+          "severity": "low"
+        },
+        {
+          "line": 64,
+          "type": "convention",
+          "code": "C0116",
+          "message": "Missing function or method docstring (missing-function-docstring)",
+          "severity": "low"
+        },
+        {
+          "line": 70,
+          "type": "convention",
+          "code": "C0116",
+          "message": "Missing function or method docstring (missing-function-docstring)",
+          "severity": "low"
+        },
+        {
+          "line": 75,
+          "type": "convention",
+          "code": "C0116",
+          "message": "Missing function or method docstring (missing-function-docstring)",
+          "severity": "low"
+        },
+        {
+          "line": 79,
+          "type": "convention",
+          "code": "C0115",
+          "message": "Missing class docstring (missing-class-docstring)",
+          "severity": "low"
+        },
+        {
+          "line": 83,
+          "type": "convention",
+          "code": "C0116",
+          "message": "Missing function or method docstring (missing-function-docstring)",
+          "severity": "low"
+        },
+        {
+          "line": 83,
+          "type": "error",
+          "code": "E0108",
+          "message": "Duplicate argument name 'x' in function definition (duplicate-argument-name)",
+          "severity": "high"
+        },
+        {
+          "line": 87,
+          "type": "convention",
+          "code": "C0116",
+          "message": "Missing function or method docstring (missing-function-docstring)",
+          "severity": "low"
+        }
+      ],
+      "total_issues": 25,
+      "by_severity": {
+        "critical": 0,
+        "high": 1,
+        "medium": 5,
+        "low": 19
+      }
+    },
+    "complexity": {
+      "file": "examples/sample_bad_code.py",
+      "maintainability_index": 39.24228001560443,
+      "maintainability_grade": "D",
+      "total_complexity": 30,
+      "average_complexity": 3.0,
+      "high_complexity_count": 1,
+      "functions_count": 10,
+      "functions": [
+        {
+          "name": "insecure_function",
+          "lineno": 7,
+          "col_offset": 0,
+          "endline": 21,
+          "complexity": 3,
+          "classname": null,
+          "is_method": false,
+          "risk_level": "low"
+        },
+        {
+          "name": "complex_function",
+          "lineno": 24,
+          "col_offset": 0,
+          "endline": 61,
+          "complexity": 19,
+          "classname": null,
+          "is_method": false,
+          "risk_level": "high"
+        },
+        {
+          "name": "load_data",
+          "lineno": 64,
+          "col_offset": 0,
+          "endline": 67,
+          "complexity": 1,
+          "classname": null,
+          "is_method": false,
+          "risk_level": "low"
+        },
+        {
+          "name": "run_command",
+          "lineno": 70,
+          "col_offset": 0,
+          "endline": 72,
+          "complexity": 1,
+          "classname": null,
+          "is_method": false,
+          "risk_level": "low"
+        },
+        {
+          "name": "hash_password",
+          "lineno": 75,
+          "col_offset": 0,
+          "endline": 76,
+          "complexity": 1,
+          "classname": null,
+          "is_method": false,
+          "risk_level": "low"
+        },
+        {
+          "name": "empty_func",
+          "lineno": 87,
+          "col_offset": 0,
+          "endline": 88,
+          "complexity": 1,
+          "classname": null,
+          "is_method": false,
+          "risk_level": "low"
+        },
+        {
+          "name": "__init__",
+          "lineno": 80,
+          "col_offset": 4,
+          "endline": 81,
+          "complexity": 1,
+          "classname": "BadExample",
+          "is_method": true,
+          "risk_level": "low"
+        },
+        {
+          "name": "method",
+          "lineno": 83,
+          "col_offset": 4,
+          "endline": 84,
+          "complexity": 1,
+          "classname": "BadExample",
+          "is_method": true,
+          "risk_level": "low"
+        },
+        {
+          "name": "__init__",
+          "lineno": 80,
+          "col_offset": 4,
+          "endline": 81,
+          "complexity": 1,
+          "classname": "BadExample",
+          "is_method": true,
+          "risk_level": "low"
+        },
+        {
+          "name": "method",
+          "lineno": 83,
+          "col_offset": 4,
+          "endline": 84,
+          "complexity": 1,
+          "classname": "BadExample",
+          "is_method": true,
+          "risk_level": "low"
+        }
+      ],
+      "raw_metrics": {
+        "loc": 88,
+        "lloc": 68,
+        "sloc": 68,
+        "comments": 0,
+        "multi": 0,
+        "single_comments": 0,
+        "blank": 20
+      },
+      "complexity_grade": "A"
+    },
+    "security": {
+      "file": "examples/sample_bad_code.py",
+      "issues": [
+        {
+          "line": 2,
+          "end_line": 2,
+          "severity": "low",
+          "confidence": "high",
+          "code": "B403",
+          "title": "Consider possible security implications associated with pickle module.",
+          "description": "https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_imports.html#b403-import-pickle",
+          "code_snippet": "1 import os\n2 import pickle\n3 import subprocess\n",
+          "test_name": "blacklist"
+        },
+        {
+          "line": 3,
+          "end_line": 3,
+          "severity": "low",
+          "confidence": "high",
+          "code": "B404",
+          "title": "Consider possible security implications associated with the subprocess module.",
+          "description": "https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_imports.html#b404-import-subprocess",
+          "code_snippet": "2 import pickle\n3 import subprocess\n4 import hashlib\n",
+          "test_name": "blacklist"
+        },
+        {
+          "line": 8,
+          "end_line": 8,
+          "severity": "medium",
+          "confidence": "high",
+          "code": "B307",
+          "title": "Use of possibly insecure function - consider using safer ast.literal_eval.",
+          "description": "https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b307-eval",
+          "code_snippet": "7 def insecure_function(user_input):\n8     eval(user_input)\n9     \n",
+          "test_name": "blacklist"
+        },
+        {
+          "line": 10,
+          "end_line": 10,
+          "severity": "low",
+          "confidence": "medium",
+          "code": "B105",
+          "title": "Possible hardcoded password: 'admin123'",
+          "description": "https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html",
+          "code_snippet": "9     \n10     password = \"admin123\"\n11     secret_key = \"my-secret-key-12345\"\n",
+          "test_name": "hardcoded_password_string"
+        },
+        {
+          "line": 11,
+          "end_line": 11,
+          "severity": "low",
+          "confidence": "medium",
+          "code": "B105",
+          "title": "Possible hardcoded password: 'my-secret-key-12345'",
+          "description": "https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html",
+          "code_snippet": "10     password = \"admin123\"\n11     secret_key = \"my-secret-key-12345\"\n12     \n",
+          "test_name": "hardcoded_password_string"
+        },
+        {
+          "line": 17,
+          "end_line": 17,
+          "severity": "medium",
+          "confidence": "high",
+          "code": "B102",
+          "title": "Use of exec detected.",
+          "description": "https://bandit.readthedocs.io/en/1.9.4/plugins/b102_exec_used.html",
+          "code_snippet": "16     try:\n17         exec(user_input)\n18     except:\n",
+          "test_name": "exec_used"
+        },
+        {
+          "line": 18,
+          "end_line": 19,
+          "severity": "low",
+          "confidence": "high",
+          "code": "B110",
+          "title": "Try, Except, Pass detected.",
+          "description": "https://bandit.readthedocs.io/en/1.9.4/plugins/b110_try_except_pass.html",
+          "code_snippet": "17         exec(user_input)\n18     except:\n19         pass\n20     \n",
+          "test_name": "try_except_pass"
+        },
+        {
+          "line": 66,
+          "end_line": 66,
+          "severity": "medium",
+          "confidence": "high",
+          "code": "B301",
+          "title": "Pickle and modules that wrap it can be unsafe when used to deserialize untrusted data, possible security issue.",
+          "description": "https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b301-pickle",
+          "code_snippet": "65     with open(filepath, 'rb') as f:\n66         data = pickle.load(f)\n67     return data\n",
+          "test_name": "blacklist"
+        },
+        {
+          "line": 71,
+          "end_line": 71,
+          "severity": "high",
+          "confidence": "high",
+          "code": "B605",
+          "title": "Starting a process with a shell, possible injection detected, security issue.",
+          "description": "https://bandit.readthedocs.io/en/1.9.4/plugins/b605_start_process_with_a_shell.html",
+          "code_snippet": "70 def run_command(cmd):\n71     os.system(cmd)\n72     subprocess.call(cmd, shell=True)\n",
+          "test_name": "start_process_with_a_shell"
+        },
+        {
+          "line": 72,
+          "end_line": 72,
+          "severity": "high",
+          "confidence": "high",
+          "code": "B602",
+          "title": "subprocess call with shell=True identified, security issue.",
+          "description": "https://bandit.readthedocs.io/en/1.9.4/plugins/b602_subprocess_popen_with_shell_equals_true.html",
+          "code_snippet": "71     os.system(cmd)\n72     subprocess.call(cmd, shell=True)\n73 \n",
+          "test_name": "subprocess_popen_with_shell_equals_true"
+        },
+        {
+          "line": 76,
+          "end_line": 76,
+          "severity": "high",
+          "confidence": "high",
+          "code": "B324",
+          "title": "Use of weak MD5 hash for security. Consider usedforsecurity=False",
+          "description": "https://bandit.readthedocs.io/en/1.9.4/plugins/b324_hashlib.html",
+          "code_snippet": "75 def hash_password(password):\n76     return hashlib.md5(password.encode()).hexdigest()\n77 \n",
+          "test_name": "hashlib"
+        }
+      ],
+      "total_issues": 11,
+      "by_severity": {
+        "critical": 0,
+        "high": 3,
+        "medium": 3,
+        "low": 5
+      },
+      "by_confidence": {
+        "high": 9,
+        "medium": 2,
+        "low": 0
+      },
+      "metrics": {}
+    },
+    "bugs": {
+      "file": "examples/sample_bad_code.py",
+      "issues": [
+        {
+          "line": 83,
+          "col": 4,
+          "severity": "high",
+          "type": "duplicate_arg",
+          "code": "E988",
+          "message": "Duplicate argument names in function: method",
+          "snippet": "def method:"
+        },
+        {
+          "line": 18,
+          "col": 4,
+          "severity": "high",
+          "type": "bare_except",
+          "code": "W0702",
+          "message": "Bare except clause catches all exceptions including KeyboardInterrupt",
+          "snippet": "except:"
+        },
+        {
+          "line": 56,
+          "col": 8,
+          "severity": "high",
+          "type": "infinite_loop",
+          "code": "B001",
+          "message": "Possible infinite while True loop without break statement",
+          "snippet": "while True:"
+        }
+      ],
+      "total_issues": 3,
+      "by_severity": {
+        "critical": 0,
+        "high": 3,
+        "medium": 0,
+        "low": 0
+      },
+      "by_type": {
+        "duplicate_arg": 1,
+        "bare_except": 1,
+        "infinite_loop": 1
+      }
+    }
+  },
+  "summary": {
+    "total_issues": 39,
+    "critical_issues": 0,
+    "high_issues": 7,
+    "medium_issues": 8,
+    "low_issues": 24,
+    "overall_score": 0,
+    "grade": "F",
+    "risk_level": "critical",
+    "style_score": 5.32,
+    "maintainability_index": 39.24228001560443,
+    "avg_complexity": 3.0,
+    "high_complexity_count": 1
+  }
+}
